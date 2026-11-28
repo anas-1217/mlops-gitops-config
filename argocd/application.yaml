@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/USERNAME/mlops-gitops-config.git
+    repoURL: https://github.com/anas-1217/mlops-gitops-config.git
     targetRevision: main
     path: k8s
   destination:
